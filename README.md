@@ -2,7 +2,7 @@
 
 An interactive 3D Earth and Moon viewer built with Python and Plotly. It uses real equirectangular satellite textures, a day/night terminator, a tidally locked Moon, and a Play/Pause animation.
 
-<img width="965" height="367" alt="image" src="https://github.com/user-attachments/assets/c066b71a-c04b-4444-a224-d08521b015d1" />
+<img width="965" height="367" alt="image" src="https://github.com/user-attachments/assets/54fcf47c-2904-4946-994c-e5823312ebfe" />
 
 ## Features
 
