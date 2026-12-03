@@ -25,7 +25,7 @@ pip install -r requirements.txt
 ## Usage
 
 ```bash
-python earth_moon_realistic.py
+python earth_moon_3d.py
 ```
 
 On first run the script downloads the textures next to itself (`earth.jpg`, `moon.jpg`, `clouds.png`) and reuses them afterwards, including offline.
